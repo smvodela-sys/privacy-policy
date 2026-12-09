@@ -1,0 +1,49 @@
+/* Wherein website: tokens mirror docs/LifeVault_04_UI_Design.md */
+:root{
+  --bg:#F6F4EF; --surface:#FFFFFF; --surface-2:#F1EEE7; --ink:#1B1D21; --ink-2:#585C63; --ink-3:#8C9097;
+  --line:#E4E0D7; --accent:#2F5D50; --accent-ink:#FFFFFF; --accent-soft:#E2EDE8; --mark:#F3D46E; --mark-soft:#FBF1C8;
+  --warn:#A8522C; --warn-soft:#F7E6DC;
+  --serif: ui-serif, "New York", "Iowan Old Style", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#121315; --surface:#1B1D20; --surface-2:#24272B; --ink:#ECEAE4; --ink-2:#A9ADB3; --ink-3:#71757B;
+    --line:#2E3136; --accent:#86C4AD; --accent-ink:#0F1A16; --accent-soft:#1E2E28; --mark:#C9A23A; --mark-soft:#3A3220;
+    --warn:#E58A62; --warn-soft:#3A2419; }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px}
+a{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header.site{border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font:600 20px var(--serif);color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand .dot{width:12px;height:22px;border-radius:3px;background:var(--accent);box-shadow:5px 0 0 -2px var(--mark)}
+.site-nav a{margin-left:20px;color:var(--ink-2);text-decoration:none;font-size:15px}
+.site-nav a:hover{color:var(--ink)}
+.hero{padding:88px 0 56px}
+.hero h1{font:600 clamp(40px,6vw,64px)/1.05 var(--serif);letter-spacing:-.02em;max-width:720px}
+.hero p{font-size:20px;color:var(--ink-2);max-width:620px;margin-top:18px}
+.cta{display:inline-block;margin-top:28px;background:var(--accent);color:var(--accent-ink);padding:14px 22px;border-radius:14px;text-decoration:none;font-weight:600}
+.note{font-size:14px;color:var(--ink-3);margin-top:12px}
+mark{background:var(--mark-soft);border-bottom:2px solid var(--mark);color:inherit;padding:0 2px}
+.cite{display:inline-block;min-width:20px;text-align:center;font:600 12px var(--sans);background:var(--mark-soft);border:1px solid var(--mark);border-radius:5px;padding:0 4px;vertical-align:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;padding:24px 0 72px}
+.card{background:var(--surface);border-radius:18px;padding:26px;box-shadow:0 1px 2px rgba(0,0,0,.05),0 8px 24px rgba(0,0,0,.05)}
+.card h3{font:600 22px var(--serif);margin-bottom:8px}
+.card p{color:var(--ink-2);font-size:16px}
+.demo{background:var(--surface);border-radius:20px;padding:28px;margin:8px 0 24px;box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.demo .q{font:600 22px var(--serif)}
+.demo .a{font:18px/1.6 var(--serif);margin-top:12px}
+.demo .nf{margin-top:14px;border-left:3px solid var(--warn);background:var(--warn-soft);padding:10px 14px;border-radius:0 10px 10px 0;font-size:15px}
+section h2{font:600 30px var(--serif);margin:40px 0 8px}
+footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--ink-3);font-size:14px}
+footer a{color:var(--ink-3);margin-right:16px}
+main.legal{max-width:760px;margin:0 auto;padding:48px 24px 72px}
+main.legal h1{font:600 40px var(--serif);margin-bottom:6px}
+main.legal h2{font:600 22px var(--serif);margin:32px 0 8px}
+main.legal p,main.legal li{color:var(--ink-2);margin-bottom:10px}
+main.legal ul{padding-left:22px}
+.updated{color:var(--ink-3);font-size:14px}
+.back-link{font-size:14px;text-decoration:none;display:inline-block;margin-bottom:18px}
+.placeholder{background:var(--warn-soft);color:var(--warn);padding:0 4px;border-radius:4px;font-weight:600}
